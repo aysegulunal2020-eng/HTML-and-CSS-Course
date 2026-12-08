@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creating CSS Effects</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>CSS Effects Showcase</h1>
+
+    <!-- Effect 1: Neon Glow Button -->
+    <section class="effect-box">
+        <h2>1. Hover Glow Button</h2>
+        <button class="glow-btn">Hover Over Me</button>
+    </section>
+
+    <!-- Effect 2: 3D Flip Card -->
+    <section class="effect-box">
+        <h2>2. 3D Flip Card</h2>
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <h3>Front Side</h3>
+                    <p>Hover to flip!</p>
+                </div>
+                <div class="flip-card-back">
+                    <h3>Back Side</h3>
+                    <p>Pure CSS 3D Transform</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Effect 3: Smooth Image Zoom -->
+    <section class="effect-box">
+        <h2>3. Smooth Zoom Container</h2>
+        <div class="zoom-container">
+            <img src="https://picsum.photos/300/200" alt="Sample Scenic View">
+        </div>
+    </section>
+
+</body>
+</html>
